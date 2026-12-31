@@ -1,0 +1,15 @@
+.env*
+*.p12
+*.jks
+*.keystore
+pass
+*.apk
+*.exe
+*.zip
+node_modules/
+android/assets/
+android/classes/
+android/dex/
+android/android-*/
+supabase/.temp/
+Ascent-*.json

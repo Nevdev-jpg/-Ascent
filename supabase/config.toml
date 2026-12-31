@@ -1,0 +1,5 @@
+[functions.ascent-plan]
+verify_jwt = true
+
+[functions.ascent-delete]
+verify_jwt = true
