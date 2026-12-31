@@ -1,4 +1,4 @@
-# Ascent Community · 1.0.11
+# Ascent Community · 1.0.14
 
 A personal learning workspace for Android and Windows. Start offline with a goal and weekly topics, import a plan, or sign in to use cloud sync and the AI planner. Each new profile starts without a preloaded personal roadmap or document library.
 
@@ -8,7 +8,7 @@ Use the latest stable release. Choose Ascent.apk for Android 8+ or Ascent-Setup.
 
 ## Updates
 
-The app checks Nevdev-jpg/-Ascent on GitHub at launch and every six hours. Publish stable releases tagged v1.0.12 and higher with those same asset names. Update checkBuild in desktop/index.html, the desktop package, NSIS and the Android manifest for each new build. Increment versionCode. Keep the signing key and pass file private and backed up. Users choose when to download and install.
+The app checks Nevdev-jpg/-Ascent on GitHub at launch and every six hours. Publish stable releases tagged v1.0.15 and higher with those same asset names. Update checkBuild in desktop/index.html, the desktop package, NSIS and the Android manifest for each new build. Increment versionCode. Keep the signing key and pass file private and backed up. Users choose when to download and install.
 
 ## Build
 
