@@ -491,36 +491,54 @@ function insights(){
  return '<div class=stack><div class=shelf>'+[['Level '+(Math.floor(xp/250)+1),xp+' XP earned'],[streak+' days','Study streak'],[mins+' min','Last 7 days']].map(([n,t])=>'<div class=card><div class="big mint">'+n+'</div>'+t+'</div>').join('')+'</div><div class=card><h2>Focus this week</h2><p>Daily target · '+s.minutesGoal+' minutes</p>'+list.map(([d,n])=>'<div class=line><b style="width:40px">'+d+'</b><div class="bar spacer"><div style="width:'+Math.min(100,100*n/s.minutesGoal)+'%"></div></div>'+n+' min</div>').join('')+'</div><div class=card><h2>Achievements</h2>'+[[s.completed.length,'First week complete'],[streak>=3,'Three days in a row'],[s.work.length,'First project'],[s.cert.length,'First credential'],[s.completed.length===weeks.length,'Roadmap complete']].map(([a,b])=>'<div class="item row">'+b+'<b class="'+(a?'mint':'muted')+'">'+(a?'Earned':'Locked')+'</b></div>').join('')+'<p>Complete tasks, weeks, projects or focus sessions to build a streak. Each level takes 250 XP.</p></div></div>'
 }
 function preferences(){
- return '<div class=stack><div class="card stack"><h2>'+esc(s.person)+'</h2><small>'+esc(s.subject)+'</small><button onclick="setup(true)">Edit profile & appearance</button><button onclick="cloud()">Cloud & sign-in</button><small>'+esc(status)+'</small><button onclick="go(9)">Backup & restore</button></div><div class="card stack"><h2>Ascent 1.0 · Build 15 · Community</h2><p>Ascent checks GitHub for updates on launch and every six hours. You choose when to install.</p><button onclick="checkBuild(true)">Check for updates</button><div id=releases></div></div></div>'
+ return '<div class=stack><div class="card stack"><h2>'+esc(s.person)+'</h2><small>'+esc(s.subject)+'</small><button onclick="setup(true)">Edit profile & appearance</button><button onclick="cloud()">Cloud & sign-in</button><small>'+esc(status)+'</small><button onclick="go(9)">Backup & restore</button></div><div class="card stack"><h2>Ascent 1.0 · Build 16 · Community</h2><p>Ascent checks GitHub on launch and every six hours while open. Open the downloaded installer to approve the update.</p><button onclick="checkBuild(true)">Check for updates</button><div id=releases role=status></div><a class=mint target=_self rel=noopener href="https://github.com/Nevdev-jpg/-Ascent/releases/latest">Open latest release ↗</a></div></div>'
 }
-async function checkBuild(manual=false){
- if(/Android/i.test(navigator.userAgent)){if(manual)tell('This test APK uses a separate signing key. Get compatible test updates directly from the developer.');return}
- const out=manual&&$('releases'), repo='Nevdev-jpg/-Ascent'
- if(out)out.textContent='Checking…'
- try{
- let res=await fetch('https://api.github.com/repos/'+repo+'/releases/latest',{cache:'no-store',signal:AbortSignal.timeout(15000)})
- if(!res.ok)throw Error()
- let r=await res.json(),m=/^v(\d+)\.(\d+)\.(\d+)$/.exec(r.tag_name)
- if(!m||r.draft||r.prerelease)throw Error()
- const [a,b,c]=m.slice(1).map(Number)
- if(a<1||a===1&&b===0&&c<=15){if(out)out.textContent='You are up to date.';return}
- const name=/Android/i.test(navigator.userAgent)?'Ascent.apk':'Ascent-Setup.exe'
- const url='https://github.com/'+repo+'/releases/download/'+m[0]+'/'+name
- if(!r.assets.some(x=>x.name===name&&x.browser_download_url===url))throw Error()
- if(out)out.innerHTML='<a class=mint href="'+url+'">Download '+m[0]+'</a>'
- if($('updateNotice')||!manual&&sessionStorage.skipRelease===m[0])return
- const box=document.createElement('div');box.id='updateNotice';box.className='card tools';box.style.cssText='position:fixed;bottom:82px;right:12px;max-width:94vw;z-index:1000;background:#112330;color:white'
- box.innerHTML='<a class=mint target=_self href="'+url+'">Download Ascent '+m[0]+' ↗</a><button>Later</button>'
- box.querySelector('button').onclick=()=>{sessionStorage.skipRelease=m[0];box.remove()};document.body.append(box)
- }catch{if(out)out.textContent='No matching release available or GitHub is unreachable.'}
+const installed16='1.0.16',channel16='Nevdev-jpg/-Ascent'
+let checking16=null, last16=0
+function release16(r){
+ if(!r||r.draft||r.prerelease||!/^v\d{1,6}\.\d{1,6}\.\d{1,6}$/.test(r.tag_name))throw Error('Invalid release')
+ const mobile=/Android/i.test(navigator.userAgent)
+ const version=r.tag_name.slice(1),name=mobile?'Ascent.apk':'Ascent-Setup.exe'
+ const url='https://github.com/'+channel16+'/releases/download/'+r.tag_name+'/'+name
+ if(!r.assets?.some(f=>f.name===name&&f.browser_download_url===url&&f.state==='uploaded'&&f.size>0))throw Error('Missing installer')
+ const numbers=version.split('.').map(Number),current=installed16.split('.').map(Number)
+ const i=numbers.findIndex((v,j)=>v!==current[j])
+ if(i<0||numbers[i]<current[i])return null
+ return {version,url}
 }
-setTimeout(()=>checkBuild(),1800);setInterval(()=>checkBuild(),21600000)
-
-
-
-
-
-
+function checkBuild(manual=false){
+ const out=manual&&$('releases')
+ if(out)out.textContent='Checking GitHub…'
+ if(!checking16){
+ last16=Date.now()
+ checking16=fetch('https://api.github.com/repos/'+channel16+'/releases/latest',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(15000)})
+ .then(r=>{if(!r.ok)throw Error();return r.json()}).then(release16)
+ .finally(()=>{checking16=null})
+ }
+ return checking16.then(info=>{
+ if(!info){$('updateNotice')?.remove();if(out)out.textContent='You are up to date.';return}
+ const {version,url}=info
+ const link='<a class="primary" style="display:inline-block;padding:10px 14px;border-radius:10px;font-weight:600" target="_self" rel="noopener" href="'+url+'">Download '+version+' ↗</a>'
+ if(out)out.innerHTML=link
+ if(!manual&&sessionStorage.skipRelease===version)return
+ if($('updateNotice')?.dataset.version===version)return
+ $('updateNotice')?.remove()
+ const box=document.createElement('aside')
+ box.id='updateNotice';box.dataset.version=version;box.className='card stack'
+ box.setAttribute('role','status')
+ box.style.cssText='position:fixed;bottom:max(16px,env(safe-area-inset-bottom));right:12px;width:min(370px,calc(100vw - 24px));max-height:75dvh;overflow:auto;z-index:1200;background:#112330;border:1px solid var(--mint);box-shadow:0 10px 40px #0008'
+ box.innerHTML='<b>Ascent Community '+version+' is available</b><small>Save your work first. '+(/Android/i.test(navigator.userAgent)?'Open the downloaded APK and tap Update.':'Close Ascent before running setup.')+' </small><div class=tools>'+link+'<button>Later</button></div>'
+ box.querySelector('button').onclick=()=>{sessionStorage.skipRelease=version;box.remove()}
+ document.body.append(box)
+ }).catch(()=>{if(out)out.textContent='Could not verify this release. Check your connection or open GitHub below.'})
+}
+function auto16(){
+ if(!document.hidden&&navigator.onLine&&Date.now()-last16>=21600000)checkBuild()
+}
+setTimeout(auto16,1800)
+setInterval(auto16,60000)
+document.addEventListener('visibilitychange',auto16)
+window.addEventListener('online',()=>{if(Date.now()-last16>60000)checkBuild()})
 function project(i){
  let a=s.projectNotes[i]||{}
  form('Project details','<b>'+esc(s.fromAI?s.aiProjects[i].name:work[i])+'</b><label>Portfolio link<input name=url type=url pattern="https://.+" value="'+esc(a.url||'')+'"></label><label>Work log<textarea name=log rows=5>'+esc(a.log||'')+'</textarea></label>'+(a.url?.startsWith('https://')?'<a class=mint target=_self href="'+esc(a.url)+'">Visit portfolio ↗</a>':''),d=>s.projectNotes[i]=d)

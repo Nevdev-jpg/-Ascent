@@ -13,3 +13,7 @@ android/dex/
 android/android-*/
 supabase/.temp/
 Ascent-*.json
+
+*Key-Password*
+*.pem
+*.key

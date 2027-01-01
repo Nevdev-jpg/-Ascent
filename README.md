@@ -1,22 +1,21 @@
-# Ascent Community 1.0.15
+# Ascent Community 1.0.16
 
 Plan a course of study, track weekly tasks and take notes on Android and Windows. Start offline with your own topics, import a plan or sign in to sync across devices and use the AI planner.
 
-## Install Build 15
+## Install Build 16
 
-[Get the Community installers on GitHub Releases](https://github.com/Nevdev-jpg/-Ascent/releases/tag/v1.0.15)
+[Download the latest Community release](https://github.com/Nevdev-jpg/-Ascent/releases/latest)
 
 Export a backup first and wait for **Synced** if you use a cloud account.
 
-- **Android 8+** — Ascent.apk installs as **Ascent 15 · Team** alongside Build 14. It uses a separate package and signing key. Sign in to the same account or restore an offline backup. Keep the old app until you verify your data. This test APK does not receive automatic GitHub updates.
-- **Windows x64** — Close Ascent Community, then run Ascent-Setup.exe. The app checks GitHub on launch and every six hours. You choose when to install updates.
+- **Android 8+** — Open Ascent.apk and tap Update over Build 15 Team. Build 15 requires this one manual download. Build 14 uses a different package. Keep that copy until you have verified your account or restored your offline backup.
+- **Windows x64** — Close Ascent Community and run Ascent-Setup.exe.
 
-## What changed
+## Updates
 
-- Ascent can merge independent changes across devices. If edits overlap, review the two copies in Settings → Cloud & sign-in → Resolve conflict.
-- Rename or delete saved plans, edit suggested titles and open direct course references where available.
-- Search weekly notes, expand the editor, insert a template and tick checklist items in Preview.
-- See daily progress, the next task and remaining AI attempts when the server supports usage reporting.
+Ascent checks the latest stable GitHub release on launch and about every six hours while open, including when the app returns to the foreground after that interval. Choose Download to open the matching installer in your browser, or Later to dismiss the notice for this session. Settings → Check for updates lets you check at any time. You approve installation on your device.
+
+For future releases, keep the package and signing identity, increase the Android version code and update installed16, the desktop package, Android manifest, UI and NSIS version. Publish a stable vX.Y.Z tag with Ascent.apk and Ascent-Setup.exe. Never upload signing keys or passwords.
 
 ## Cloud setup
 
@@ -30,4 +29,5 @@ For a fresh deployment, the included SQL sets a default of five attempts per acc
 
 ## Privacy
 
-Signed-in profiles sync through Supabase. An online plan sends your goal and study preferences to the configured AI provider. Avoid personal or confidential information in goals. Check learning recommendations before relying on them. GitHub receives Windows release checks. Offline study and local backups are available without an account.
+Signed-in profiles sync through Supabase. An online plan sends your goal and study preferences to the configured AI provider. Avoid personal or confidential information in goals. Check learning recommendations before relying on them. GitHub receives release checks. Offline study and local backups are available without an account.
+
