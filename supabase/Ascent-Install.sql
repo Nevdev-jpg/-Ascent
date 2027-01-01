@@ -41,6 +41,12 @@ create table if not exists public.ascent_ai_counters(
 alter table public.ascent_ai_users enable row level security;
 alter table public.ascent_ai_counters enable row level security;
 revoke all on public.ascent_ai_users, public.ascent_ai_counters from public,anon,authenticated;
+-- Optional owner-specific daily overrides are set by a database administrator.
+create table if not exists public.ascent_ai_limits(
+ owner uuid primary key references auth.users(id) on delete cascade,
+ cap int not null check(cap between 1 and 100));
+alter table public.ascent_ai_limits enable row level security;
+revoke all on public.ascent_ai_limits from public,anon,authenticated;
 create or replace function public.ascent_quota(who uuid, token_id uuid, operation text)
 returns text language plpgsql security definer set search_path='' as $$
 declare u public.ascent_ai_users%rowtype; today_utc date := (now() at time zone 'UTC')::date; maximum int; used_count int;
@@ -52,9 +58,9 @@ begin
  select * into u from public.ascent_ai_users where owner=who for update;
  if not found then return 'invalid';end if;
  if operation='start' then
-  if u.last_ok > now()-interval '7 days' then return 'weekly';end if;
+
   if u.until_time>now() then return 'busy';end if;
-  if u.attempt_day=today_utc and u.attempts>=3 then return 'daily';end if;
+  if u.attempt_day=today_utc and u.attempts>=coalesce((select cap from public.ascent_ai_limits where owner=who),5) then return 'daily';end if;
   update public.ascent_ai_users set ticket=token_id,until_time=now()+interval '100 seconds',
    attempts=case when attempt_day=today_utc then attempts+1 else 1 end,attempt_day=today_utc where owner=who;
   return 'ok';
@@ -75,4 +81,23 @@ end;
 $$;
 revoke all on function public.ascent_quota(uuid,uuid,text) from public,anon,authenticated;
 grant execute on function public.ascent_quota(uuid,uuid,text) to service_role;
+commit;
+
+begin;
+create or replace function public.ascent_my_usage()
+returns jsonb language sql stable security definer set search_path = ''
+as $$
+ with me as (
+   select auth.uid() as id, (now() at time zone 'UTC')::date as today
+ ), tally as (
+   select coalesce((select cap from public.ascent_ai_limits where owner=me.id),5) as cap,
+     case when u.attempt_day = me.today then u.attempts else 0 end as used,
+     (me.today + 1)::timestamp at time zone 'UTC' as reset_at
+   from me left join public.ascent_ai_users u on u.owner=me.id where me.id is not null
+ )
+ select jsonb_build_object('cap',cap,'remaining',greatest(0,cap-used),'reset_at',reset_at) from tally;
+$$;
+revoke all on function public.ascent_my_usage() from public,anon;
+grant execute on function public.ascent_my_usage() to authenticated;
+notify pgrst,'reload schema';
 commit;

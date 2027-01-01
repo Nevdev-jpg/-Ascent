@@ -1,6 +1,6 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pk.ammar.ascent.community" android:versionCode="14" android:versionName="1.0.14">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pk.ammar.ascent.commtrial" android:versionCode="15" android:versionName="1.0.15">
 <uses-permission android:name="android.permission.INTERNET"/><uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
-<application android:label="Ascent Community" android:icon="@drawable/ascent" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false">
+<application android:label="Ascent 15 · Team" android:icon="@drawable/ascent" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false">
 <activity android:name="pk.ammar.ascent.MainActivity" android:exported="true" android:configChanges="screenSize|orientation|keyboardHidden|smallestScreenSize" android:windowSoftInputMode="adjustResize">
 <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
 </activity></application></manifest>

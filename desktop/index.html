@@ -19,7 +19,21 @@ body:not([data-theme=Sea]) .active{background:#ffffff12;color:var(--mint)}
 [data-theme=Sunrise] .hero{background-blend-mode:luminosity;background-color:#753d25}
 h1,h2,.card{overflow-wrap:anywhere}textarea,input,select{font-size:16px}dialog{max-height:92vh}#syncState{overflow-wrap:anywhere}
 @media(max-width:840px){.hero h1{max-width:80%}.mobile{font-size:18px}.heading p{font-size:13px}aside{width:248px}.first main{padding:16px}.first #screen{width:min(100%,480px)}}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.planButton{margin:3px 0 20px;width:100%;padding:16px;justify-content:space-between;text-align:left;border-color:#346961;background:linear-gradient(115deg,#123834,#16293c);color:var(--mint);font-size:16px}.planButton small{font-weight:400;color:#bdd2dc;margin-top:2px}.star{font-size:29px;padding-right:6px}.planRow{overflow-wrap:anywhere;padding:13px;border:1px solid var(--line);border-radius:12px;background:#0c1521}.planRow summary{font-size:15px}.planRow p{color:#bdd2dc}#modal textarea{min-height:90px}#problem:empty{display:none}#modal .stack{min-width:0}#modal a{overflow-wrap:anywhere}#modal input,#modal textarea{max-width:100%} .planModes{display:grid;grid-template-columns:1fr .9fr 1.15fr;gap:3px;background:#081522;padding:4px;border-radius:12px}.planModes button{font-size:13px;padding:11px 2px;border:none;background:none;color:#b8cadd}.planModes .selected{background:#20433e;color:var(--mint)}.starter{display:flex;justify-content:space-between;text-align:left}.starter small{font-weight:400}.consent{display:flex;gap:10px;font-size:13px}.consent input{flex:0 0 18px;height:18px;accent-color:var(--mint)}#aiStatus:empty{display:none}#modal>div.stack{gap:12px}#modal .stack[hidden]{display:none!important}#modal textarea#intent{min-height:68px}#modal input[type=date]{box-sizing:border-box;min-height:44px}#modal .stack>label{min-width:0} .clock{font-size:clamp(30px,9.5vw,42px);letter-spacing:-1px}.focus.row{gap:6px}.focus.row button{padding:11px 12px}.formatting{gap:6px;flex-wrap:wrap}.formatting button{min-width:40px;padding:9px 12px;font-size:16px}.ascentQuestion{width:min(400px,92vw);background:var(--card,#111c29);color:inherit;border:1px solid #46516a;border-radius:18px;padding:24px}.ascentQuestion .tools{justify-content:flex-end}.ascentQuestion .danger{background:#fa8686;color:#270707;font-weight:bold}.ascentQuestion::backdrop{background:#030911aa;backdrop-filter:blur(4px)}.stack select{max-width:100%;min-width:0}.stack label{min-width:0}img.avatar{padding:0;width:42px;height:42px;box-shadow:0 0 0 2px var(--line)}.photoCard{display:flex;align-items:center;gap:16px;border-radius:18px;padding:16px;background:var(--bg);border:1px solid var(--line)}.photoCard small,.upload small{display:block;color:var(--soft);font-weight:400;margin:4px 0 8px}.photoDisc{flex:none;width:clamp(56px,16vw,82px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:var(--panel);border:2px solid var(--mint);font-size:21px;color:var(--mint);font-weight:700;overflow:hidden}.photoDisc img{width:100%;height:100%;object-fit:cover}.photoCard .tools{gap:6px;flex-wrap:wrap}.photoCard .pickPhoto,.upload{position:relative;overflow:hidden;cursor:pointer}.photoCard .pickPhoto{display:inline-flex;align-items:center;flex-direction:row;gap:7px;padding:10px 12px;border-radius:11px;background:var(--mint);color:#101b25;font-weight:650;font-size:13px}.photoCard .removePhoto{color:#fa9595;font-size:13px;padding:10px 5px}.upload{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:20px 15px;background:var(--bg);border-radius:16px;border:1px dashed var(--soft);color:var(--mint);font-weight:600}.upload:before{content:'↑';display:grid;place-items:center;width:34px;height:34px;border-radius:11px;color:var(--mint);background:var(--panel);font-size:22px}.upload:hover,.upload:focus-within,.pickPhoto:focus-within{outline:2px solid var(--mint);outline-offset:2px}.upload input[type=file],.pickPhoto input[type=file]{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;margin:0;padding:0}.upload input::file-selector-button,.pickPhoto input::file-selector-button{cursor:pointer}.photoCard+div.tag{display:none}</style>
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.planButton{margin:3px 0 20px;width:100%;padding:16px;justify-content:space-between;text-align:left;border-color:#346961;background:linear-gradient(115deg,#123834,#16293c);color:var(--mint);font-size:16px}.planButton small{font-weight:400;color:#bdd2dc;margin-top:2px}.star{font-size:29px;padding-right:6px}.planRow{overflow-wrap:anywhere;padding:13px;border:1px solid var(--line);border-radius:12px;background:#0c1521}.planRow summary{font-size:15px}.planRow p{color:#bdd2dc}#modal textarea{min-height:90px}#problem:empty{display:none}#modal .stack{min-width:0}#modal a{overflow-wrap:anywhere}#modal input,#modal textarea{max-width:100%} .planModes{display:grid;grid-template-columns:1fr .9fr 1.15fr;gap:3px;background:#081522;padding:4px;border-radius:12px}.planModes button{font-size:13px;padding:11px 2px;border:none;background:none;color:#b8cadd}.planModes .selected{background:#20433e;color:var(--mint)}.starter{display:flex;justify-content:space-between;text-align:left}.starter small{font-weight:400}.consent{display:flex;gap:10px;font-size:13px}.consent input{flex:0 0 18px;height:18px;accent-color:var(--mint)}#aiStatus:empty{display:none}#modal>div.stack{gap:12px}#modal .stack[hidden]{display:none!important}#modal textarea#intent{min-height:68px}#modal input[type=date]{box-sizing:border-box;min-height:44px}#modal .stack>label{min-width:0} .clock{font-size:clamp(30px,9.5vw,42px);letter-spacing:-1px}.focus.row{gap:6px}.focus.row button{padding:11px 12px}.formatting{gap:6px;flex-wrap:wrap}.formatting button{min-width:40px;padding:9px 12px;font-size:16px}.ascentQuestion{width:min(400px,92vw);background:var(--card,#111c29);color:inherit;border:1px solid #46516a;border-radius:18px;padding:24px}.ascentQuestion .tools{justify-content:flex-end}.ascentQuestion .danger{background:#fa8686;color:#270707;font-weight:bold}.ascentQuestion::backdrop{background:#030911aa;backdrop-filter:blur(4px)}.stack select{max-width:100%;min-width:0}.stack label{min-width:0}img.avatar{padding:0;width:42px;height:42px;box-shadow:0 0 0 2px var(--line)}.photoCard{display:flex;align-items:center;gap:16px;border-radius:18px;padding:16px;background:var(--bg);border:1px solid var(--line)}.photoCard small,.upload small{display:block;color:var(--soft);font-weight:400;margin:4px 0 8px}.photoDisc{flex:none;width:clamp(56px,16vw,82px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:var(--panel);border:2px solid var(--mint);font-size:21px;color:var(--mint);font-weight:700;overflow:hidden}.photoDisc img{width:100%;height:100%;object-fit:cover}.photoCard .tools{gap:6px;flex-wrap:wrap}.photoCard .pickPhoto,.upload{position:relative;overflow:hidden;cursor:pointer}.photoCard .pickPhoto{display:inline-flex;align-items:center;flex-direction:row;gap:7px;padding:10px 12px;border-radius:11px;background:var(--mint);color:#101b25;font-weight:650;font-size:13px}.photoCard .removePhoto{color:#fa9595;font-size:13px;padding:10px 5px}.upload{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:20px 15px;background:var(--bg);border-radius:16px;border:1px dashed var(--soft);color:var(--mint);font-weight:600}.upload:before{content:'↑';display:grid;place-items:center;width:34px;height:34px;border-radius:11px;color:var(--mint);background:var(--panel);font-size:22px}.upload:hover,.upload:focus-within,.pickPhoto:focus-within{outline:2px solid var(--mint);outline-offset:2px}.upload input[type=file],.pickPhoto input[type=file]{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;margin:0;padding:0}.upload input::file-selector-button,.pickPhoto input::file-selector-button{cursor:pointer}.photoCard+div.tag{display:none}.plan15{display:block;text-align:left;overflow-wrap:anywhere;white-space:normal;min-width:0}
+.track15{height:7px;border-radius:8px;background:var(--line);overflow:hidden;margin:12px 0}.track15 div{height:100%;background:var(--mint)}
+#studyText{font:16px/1.7 "Segoe UI",sans-serif;min-height:260px;padding:18px;background:#0c1522;border-radius:14px;resize:vertical}
+#pad15.wide15{position:fixed;inset:0;overflow:auto;z-index:999;background:var(--bg);border-radius:0;padding:clamp(12px,3vw,36px);display:flex;flex-direction:column}
+.wide15 #studyText{flex:1;min-height:35dvh}.wide15>*{flex-shrink:0}
+#pad15 .formatting{padding:6px;background:#0c1522;border-radius:12px;gap:5px;flex-wrap:wrap}
+#pad15 .formatting button{min-height:38px;padding:6px 11px}
+#pad15 select{min-width:0;max-width:100%}#pad15{min-width:0}
+#quota15,#save15{color:var(--mint)}#hits15 small{white-space:pre-wrap}
+button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+@media(max-width:600px){#pad15{padding:12px;gap:12px}#pad15 .tools{gap:6px}#pad15 button{font-size:13px;padding:9px}#studyText{padding:12px}.plan15{max-width:100%}}
+.saved15{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;padding:13px 0;border-top:1px solid var(--line)}
+.saved15 .plan15{width:100%;text-align:left;line-height:1.5}
+@media(max-width:580px){.saved15{grid-template-columns:1fr 1fr}.saved15 .plan15{grid-column:1/-1}.saved15 button{min-height:42px}#pad15 .formatting button{padding:6px 8px;min-width:31px}.formatting{justify-content:space-between}}
+</style>
 <div id=reader hidden></div><aside id=side></aside><main><header><button class="mobile x" onclick="side.classList.toggle('open')">☰</button><span id=crumb></span><div class=tools><span id=date></span><button id=bell onclick="alerts()"></button></div></header><div id=screen></div></main>
 <dialog id=modal></dialog><div id=notice hidden></div>
 <script>/*MIT License
@@ -72,12 +86,12 @@ prepareWeek();document.body.classList.remove('first');document.body.dataset.them
 side.innerHTML='<div class="brand"><svg viewBox="0 0 40 40"><path fill="#66edc6" d="M1 33 19 3l6 10-5 8-2-4-9 16zm13 0 13-21 12 21H23l4-7h1l-1-2-5 9z"/></svg>Ascent<button class="mobile x" onclick="side.classList.remove(\'open\')">×</button></div>'+nav.map((n,i)=>(i===0||i===5?'<div class=tag>'+(i?'Career':'Workspace')+'</div>':i===8?'<div class=spacer></div><div class=tag>Tools</div>':'')+'<button class="'+(page===i?'active':'')+'" onclick="go('+i+')">'+icon(i===10?1:i===11?7:i)+n+'</button>').join('')+'<div class=profile onclick="go(11)">'+(s.avatar?'<img class=avatar src="'+s.avatar+'">':'<div class=avatar>'+esc(s.person.slice(0,2).toUpperCase())+'</div>')+'<div><b>'+esc(s.person)+'</b><small id=syncState>'+esc(status)+'</small></div></div>'
 $('date').textContent=new Date().toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'})
 $('bell').innerHTML=icon(10)+' '+due().length;$('bell').title='Due tasks';$('crumb').textContent='Workspace   /   '+nav[page]
-$('screen').innerHTML='<div class=heading><h1>'+(page?nav[page]:'Welcome back, '+esc(s.person.split(' ')[0])+'<span class=mint>.</span>')+'</h1><p>'+[''+esc(s.subject)+' · Daily goal '+s.minutesGoal+' min','Choose your focus week and mark completed weeks yourself.','Your checklist follows your focus week. The bell shows tasks due this week through today.','Add your own guides and open them here.','Dashboard notes stay separate from your Obsidian vault.','Projects for your active roadmap.','Enter take-home payments in PKR after costs, taxes and essentials.','Keep your badges and verification links together.','Save organized copies while leaving the originals untouched.','Export your profile, notes, attachments and progress.','Your recent study activity.','Account, appearance and updates.'][page]+'</p></div>'+[home,road,tasks,library,notes,projects,money,certs,organizer,backup,insights,preferences][page]();tick()
+$('screen').innerHTML='<div class=heading><h1>'+(page?nav[page]:'Welcome back, '+esc(s.person.split(' ')[0])+'<span class=mint>.</span>')+'</h1><p>'+[''+esc(compact15(s.subject))+' · Daily goal '+s.minutesGoal+' min','Choose your focus week and mark completed weeks yourself.','Your checklist follows your focus week. The bell shows tasks due this week through today.','Add your own guides and open them here.','Dashboard notes stay separate from your Obsidian vault.','Projects for your active roadmap.','Enter take-home payments in PKR after costs, taxes and essentials.','Keep your badges and verification links together.','Save organized copies while leaving the originals untouched.','Export your profile, notes, attachments and progress.','Your recent study activity.','Account, appearance and updates.'][page]+'</p></div>'+[home,road,tasks,library,notes,projects,money,certs,organizer,backup,insights,preferences][page]();tick()
 }
 function change(fn){fn();save();render()}
 function due(){return s.tasks.filter(t=>t.week===s.w&&!t.done&&t.date<=day())}
 function alerts(){popup('Due now',due().map(t=>'<div>'+esc(t.name)+'<small>'+t.date+'</small></div>').join('')||'All caught up.');$('modal').innerHTML+='<button onclick="modal.close();go(2)">Manage tasks</button>'}
-function task(i=-1){let t=s.tasks[i]||{};form(i<0?'Add task':'Edit task',field('Task','name','text',t.name||'','maxlength=150 pattern=".*\\S.*"')+field('Due date','date','date',t.date||day())+weekPicker(t.week??s.w)+'<label>Priority<select name=priority>'+['Normal','High','Low'].map(a=>'<option '+(t.priority===a?'selected':'')+'>'+a+'</option>').join('')+'</select></label>',d=>{d.week=+d.week;if(d.week!==s.w)showAllTasks=true;if(i<0)s.tasks.push({...d,done:false});else Object.assign(t,d)})}
+function task(i=-1){let t=s.tasks[i]||{};form(i<0?'Add task':'Edit task',field('Task','name','text',t.name||'','maxlength=150 pattern=".*\\S.*"')+field('Due date','date','date',t.date||day())+weekPicker(t.week??s.w)+'<label>Priority<select name=priority>'+['Normal','High','Low'].map(a=>'<option '+(t.priority===a?'selected':'')+'>'+a+'</option>').join('')+'</select></label>',d=>{d.week=+d.week;if(d.week!==s.w)showAllTasks=true;if(i<0)s.tasks.push({...d,uid15:Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-'),done:false});else Object.assign(t,d)})}
 
 function reminder(){form('Daily study reminder','<label>Local time (clear to turn off)<input type=time name=time value="'+esc(s.remind||'')+'"></label><small>Ascent shows an alert when open at this time. Keep Ascent on screen for alerts.</small>',d=>{s.remind=d.time;s.last=''})}
 setInterval(()=>{let d=new Date;if(s.remind===pad(d.getHours())+':'+pad(d.getMinutes())&&s.last!==day()){s.last=day();save();tell('Time to study • Week '+(s.w+1)+' · '+weeks[s.w][0])}},10000)
@@ -85,7 +99,7 @@ function tasks(all=true){let full=all&&showAllTasks;let rows=s.tasks.map((t,i)=>
 function home(){let [title,phase]=weeks[s.w],n=s.completed.length,p=Math.round(n/weeks.length*100)
 return `<div class=grid><div class="card hero"><span class=pill>WEEK ${pad(s.w+1)} &nbsp; / &nbsp; ${weeks.length}</span><h1>${esc(title)}</h1><p>${esc(phase)}</p><div class=tools><button class=primary onclick="study(s.w)">Continue study ${icon(12)}</button><button onclick="go(4)">${icon(4)} Notes</button></div></div>
 <div class=card><div class=row><h2>Roadmap progress</h2><button class=plain onclick="go(1)">View all ${icon(12)}</button></div><div class=ring style="--pct:${n/weeks.length*100}%"><div><div class=big>${p}%</div><small>Completed</small></div></div><center class=muted>${n} of ${weeks.length} weeks complete</center></div>
-${tasks(false)}<div class=card><div class=row><h2>Focus timer</h2><span class=pill>${s.timer?"Next: ":""}${hms(s.length*60)} <button class=plain onclick="editDuration()">Edit</button></span></div><div class="focus row"><div class=clock id=clock>${hms(s.length*60)}</div><button class=primary onclick="timer()">${s.timer?'Stop':icon(14)+' Start'}</button></div><div class="rule muted">${hms((s.minutes[day()]||0)*60)} focused today</div><small>Keep Ascent visible for reminders.</small></div>
+${daily15()}${tasks(false)}<div class=card><div class=row><h2>Focus timer</h2><span class=pill>${s.timer?"Next: ":""}${hms(s.length*60)} <button class=plain onclick="editDuration()">Edit</button></span></div><div class="focus row"><div class=clock id=clock>${hms(s.length*60)}</div><button class=primary onclick="timer()">${s.timer?'Stop':icon(14)+' Start'}</button></div><div class="rule muted">${hms((s.minutes[day()]||0)*60)} focused today</div><small>Keep Ascent visible for reminders.</small></div>
 <div class="card full"><div class=row><h2>Quick access</h2><button class=plain onclick="go(3)">PDF library ${icon(12)}</button></div><div class=tools><button onclick="newPlan()">Plan with AI</button><button onclick="go(4)">Study notes</button><button onclick="go(5)">Projects</button></div></div></div>`}
 function hms(seconds){
  const t=Math.max(0,Math.ceil(seconds));return Math.floor(t/3600)+':'+pad(Math.floor(t/60)%60)+':'+pad(t%60)
@@ -104,7 +118,7 @@ function tick(){if(s.timer&&Date.now()>=s.timer){let end=s.timer;change(()=>{s.t
 setInterval(tick,1000)
 function toggle(k,i,on){if(on)logDay();let open=[...document.querySelectorAll('details')].map(d=>d.open);change(()=>s[k]=on?[...new Set([...s[k],i])]:s[k].filter(a=>a!==i));document.querySelectorAll('details').forEach((d,i)=>d.open=open[i])}
 function road(){return '<div class=stack><div class=tools><button class=primary onclick="newPlan()">✦ Plan with AI</button>'+(s.plans?.length?'<button onclick="savedPlans()">Saved plans · '+s.plans.length+'</button>':'')+'</div>'+(s.path==='Custom'&&weeks.length<104?'<button onclick="editWeek()">+ Add week</button>':'')+''+[...new Set(weeks.map(w=>w[1]))].map((phase,j)=>`<details class=card ${weeks[s.w][1]===phase?'open':''}><summary>${pad(j+1)} &nbsp; ${esc(phase)}</summary>${weeks.map(([title,p],i)=>phase!==p?'':`<div class="item line"><input aria-label="Complete week ${i+1}" type=checkbox ${s.completed.includes(i)?'checked':''} onchange="toggle('completed',${i},this.checked)"><span>${pad(i+1)} · ${esc(title)} ${i===s.w?'<b class=mint> · Focus</b>':''}</span>${s.path==='Custom'?'<button class=plain onclick="editWeek('+i+')">Edit</button>':''}<button class=plain onclick="study(${i})">Open</button></div>`).join('')}</details>`).join('')+'</div>'}
-function study(i){let [title,phase,links,practice]=weeks[i];popup('Week '+pad(i+1)+' · '+esc(title),`${links.length?'<div class=tag>Lesson links · online</div>':''}${links.map(([a,b])=>'<a class=mint target=_self rel=noopener href="'+esc(b)+'">'+esc(a)+' · '+esc(b.split('/')[2])+' ↗</a>').join('')}<div class=tag>Practice</div><div style="white-space:pre-wrap">${esc(practice)}</div><button onclick="modal.close();focusWeek(${i});go(4)">Focus on this week & open notes</button><button class=primary onclick="modal.close();toggle('completed',${i},${!s.completed.includes(i)})">${s.completed.includes(i)?'Mark incomplete':'Mark week complete'}</button>`)}
+function study(i){let [title,phase,links,practice]=weeks[i];links=links15(weeks[i],s.subject);popup('Week '+pad(i+1)+' · '+esc(title),`${links.length?'<div class=tag>Lesson links · online</div>':'<small>No direct lesson yet. Use Edit on the roadmap to add a link.</small>'}${links.map(([a,b])=>'<a class=mint target=_self rel=noopener href="'+esc(b)+'">'+esc(a)+' · '+esc(b.split('/')[2])+' ↗</a>').join('')}<div class=tag>Practice</div><div style="white-space:pre-wrap">${esc(practice)}</div><button onclick="modal.close();focusWeek(${i});go(4)">Focus on this week & open notes</button><button class=primary onclick="modal.close();toggle('completed',${i},${!s.completed.includes(i)})">${s.completed.includes(i)?'Mark incomplete':'Mark week complete'}</button>`)}
 async function download(blob,name){
 try{
 if(typeof NativeSave==='undefined'){
@@ -125,7 +139,7 @@ function retiredPDF(i){let url=URL.createObjectURL(decode(pdfs[i][2],'applicatio
 function book(i){if(!session||!pdfs[i])return String();let [title,group]=pdfs[i];return '<button onclick="pdf('+i+')"><div class=icon>'+icon(13)+'</div><span>'+esc(title)+'<small>'+group+'</small></span></button>'}
 function search(q){let count=0;document.querySelectorAll('#books button').forEach(b=>{b.hidden=!b.textContent.toLowerCase().includes(q.toLowerCase().trim());if(!b.hidden)count++});$('noresults').hidden=!!count}
 function library(){return '<div class=stack>'+inputFile('Library')+'<small>8 MB total for PDFs and certificate files, included in backups and sync.</small><div>'+fileShelf('Library')+'</div></div>'}
-function notes(){let w=weeks[s.w];return `<div class=stack><div class="card stack"><select onchange="focusWeek(+this.value)">${weeks.map(([t],i)=>'<option value="'+i+'" '+(i===s.w?'selected':'')+'>Week '+pad(i+1)+' · '+esc(t)+'</option>').join('')}</select><small>${esc(w[3])}</small>${noteBar()}<textarea id=studyText rows=10 placeholder="Write your notes here…"  oninput="s.notes[s.w]=this.value;save()">${esc(s.notes[s.w]||'')}</textarea><div class=tools><button onclick="previewNote()">Preview</button><button onclick="download(new Blob([$('screen').querySelector('textarea').value]),'Week-'+(s.w+1)+'-notes.md')">Export Markdown</button><a class=mint href="obsidian://open?vault=${encodeURIComponent(s.vault)}${w[4]?'&file='+encodeURIComponent(w[4]):''}">Open week in Obsidian ↗</a></div></div>
+function notes(){let w=weeks[s.w];return `<div class=stack><div id=pad15 class="card stack">${noteTools()}<select onchange="focusWeek(+this.value)">${weeks.map(([t],i)=>'<option value="'+i+'" '+(i===s.w?'selected':'')+'>Week '+pad(i+1)+' · '+esc(t)+'</option>').join('')}</select><small>${esc(w[3])}</small>${noteBar()}<textarea id=studyText rows=10 placeholder="Write your notes here…"  oninput="edit15(this)">${esc(s.notes[s.w]||'')}</textarea><div class=row><small id=count15>${words15(s.notes[s.w]||'')}</small><small id=save15>Autosave on</small></div><div class=tools><button onclick="previewNote()">Preview</button><button onclick="download(new Blob([$('screen').querySelector('textarea').value]),'Week-'+(s.w+1)+'-notes.md')">Export Markdown</button><a class=mint href="obsidian://open?vault=${encodeURIComponent(s.vault)}${w[4]?'&file='+encodeURIComponent(w[4]):''}">Open week in Obsidian ↗</a></div></div>
 <div class="card stack"><h2>Obsidian vault</h2><label>Existing vault name<input value="${esc(s.vault)}" onchange="s.vault=this.value.trim();save();render()"></label><small>Requires Obsidian and matching week paths. Keep your own notes safe. Extract the starter separately if needed.</small><button onclick="starterZip()">Download starter vault</button></div></div>`}
 function starterZip(){let files={};weeks.forEach((w,i)=>files['Week '+pad(i+1)+'.md']=fflate.strToU8('# '+w[0]+'\n\n## Practice\n'+w[3]+'\n\n## Notes\n\n## Review'));download(new Blob([fflate.zipSync(files)],{type:'application/zip'}),'Ascent-notes.zip')}
 const work=[]
@@ -151,8 +165,8 @@ seen.add(path.toLowerCase());entries[path]=new Uint8Array(await f.arrayBuffer())
 }
 download(new Blob([fflate.zipSync(entries,{level:0})],{type:'application/zip'}),'Sorted-'+day()+'.zip')
 out.textContent='ZIP prepared with '+files.length+' files.'
-}catch(e){out.textContent=e.message}finally{btn.disabled=false}}
-async function copyFiles(){let out=$('result'),btn=$('copybtn'),files=[...$('files').files],count=0;btn.disabled=true;try{if(!window.showDirectoryPicker)throw Error('Use desktop Chrome or Edge with folder access.');let dest=await window.showDirectoryPicker({mode:'readwrite'}),folder='Ascent '+day()+' '+Date.now(),root=await dest.getDirectoryHandle(folder,{create:true});for(let f of files){let g=await root.getDirectoryHandle(group(f.name),{create:true});let name=f.name;try{await g.getFileHandle(name);throw Error('Duplicate name. Select files with unique names.')}catch(e){if(e.name!=='NotFoundError')throw e}let h=await g.getFileHandle(name,{create:true});await f.stream().pipeTo(await h.createWritable());count++}out.textContent=count+' copies saved in '+folder}catch(e){out.textContent=count+' copied. '+e.message}finally{btn.disabled=false}}
+}catch(e){out.textContent=e.message}finally{btn.disabled=false;refreshQuota()}}
+async function copyFiles(){let out=$('result'),btn=$('copybtn'),files=[...$('files').files],count=0;btn.disabled=true;try{if(!window.showDirectoryPicker)throw Error('Use desktop Chrome or Edge with folder access.');let dest=await window.showDirectoryPicker({mode:'readwrite'}),folder='Ascent '+day()+' '+Date.now(),root=await dest.getDirectoryHandle(folder,{create:true});for(let f of files){let g=await root.getDirectoryHandle(group(f.name),{create:true});let name=f.name;try{await g.getFileHandle(name);throw Error('Duplicate name. Select files with unique names.')}catch(e){if(e.name!=='NotFoundError')throw e}let h=await g.getFileHandle(name,{create:true});await f.stream().pipeTo(await h.createWritable());count++}out.textContent=count+' copies saved in '+folder}catch(e){out.textContent=count+' copied. '+e.message}finally{btn.disabled=false;refreshQuota()}}
 function backup(){return '<div class="card stack"><h2>Dashboard backup</h2><p>Export before uninstalling or clearing app data. The JSON contains your tasks, study notes, progress, credentials and finances. Store it privately. Back up your actual Obsidian folder separately.</p><button class=primary onclick="download(new Blob([JSON.stringify(s)]),\'Ascent-'+day()+'.json\')">Export backup</button><label class=upload>Choose backup<small>Ascent JSON file</small><input type=file accept=".json" onchange="restore(this)"></label><small>Restoring replaces dashboard entries. Keep a copy of your current data first.</small></div>'}
 let today=day();setInterval(()=>{if(today!==day()){today=day();if(!modal.open&&page===0)render()}},30000)
 const courseLinks=["https://cs50.harvard.edu/python/2022/weeks/0/","https://cs50.harvard.edu/python/2022/weeks/1/","https://cs50.harvard.edu/python/2022/weeks/2/","https://cs50.harvard.edu/python/2022/weeks/6/","https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content","https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Styling_the_content","https://edu.gcfglobal.org/en/excel/","","https://edu.gcfglobal.org/en/resumewriting/","https://edu.gcfglobal.org/en/interviewingskills/","https://edu.gcfglobal.org/en/beginning-graphic-design/","https://www.khanacademy.org/math/statistics-probability"]
@@ -176,9 +190,9 @@ const starterPaths=[
  [8,'Write a résumé','Describe a personal project in three concise bullet points.','Review résumé sections','Draft one page','Proofread and save a PDF','One-page résumé'],
  [9,'Practice interviews','Answer three questions using real examples and record a short mock interview.','Prepare an introduction','Record your answers','Review and improve one answer','Mock interview recording']]]
 ]
-function resource(t){
+function course15(t){
  let matched=[[/\bpython\b/i,0,'CS50 Python'],[/\b(html|web design)\b/i,4,'MDN HTML'],[/\bcss\b/i,5,'MDN CSS'],[/\b(excel|spreadsheets?)\b/i,6,'LearnFree Excel'],[/graphic design|typography/i,10,'LearnFree design'],[/resume writing|résumé/i,8,'LearnFree résumé writing'],[/interview/i,9,'LearnFree interviews'],[/statistics|probability/i,11,'Khan Academy statistics']].find(a=>a[0].test(t))
- return matched?{url:courseLinks[matched[1]],lesson:matched[2]+' · course reference'}:{url:'https://www.google.com/search?q='+encodeURIComponent('free lesson '+t.slice(0,160)),lesson:'Search for a free lesson · check results'}
+ return matched?{url:courseLinks[matched[1]],lesson:matched[2]+' · course reference'}:null
 }
 function loadStarter(i){
  const [goal,_,rows]=starterPaths[i]
@@ -188,9 +202,9 @@ function loadStarter(i){
  $('answer').value=JSON.stringify(b);previewPlan()
 }
 function plannerPanel(){
- return '<div class=stack><div class=tag>Starting point</div><div class=planModes><button id=onlineMode onclick="setMode(0)">✦ Generate</button><button id=localMode onclick="setMode(1)">Offline</button><button id=manualMode onclick="setMode(2)">Paste reply</button></div><div class=stack id=onlinePanel><p style="margin:0">Create a personalized plan for 1–24 weeks. Review before adding it to Ascent.</p>'+(session?'<label class=consent><input type=checkbox id=consent> Send my goal, week count and daily minutes to the project server and Cloudflare AI. Leave out private information.</label><label class=consent><input type=checkbox id=fallback> If needed, also allow Groq and OpenRouter’s free model providers to process this request.</label><button class=primary id=runAI onclick="runAI()">Generate roadmap '+icon(12)+'</button><small>One successful plan every 7 days per account. Saved plans remain available offline.</small>':'<button class=primary onclick="rememberInput();cloud()">Connect cloud account</button><small>Direct AI needs an Ascent project with generation enabled. No provider key is entered here. Offline plans and Paste reply work without sign-in.</small>')+'<div id=aiStatus class=amber role=status></div></div><div id=localPanel class=stack hidden><small>Pick a ready-made plan. It uses the start date and minutes you choose, with its own week count. No account or AI credits needed.</small>'+starterPaths.map(([t,d],i)=>'<button class=starter onclick="loadStarter('+i+')"><span>'+t+'<small>'+d+'</small></span>'+icon(12)+'</button>').join('')+'</div></div>'
+ return '<div class=stack><div class=tag>Starting point</div><div class=planModes><button id=onlineMode onclick="setMode(0)">✦ Generate</button><button id=localMode onclick="setMode(1)">Offline</button><button id=manualMode onclick="setMode(2)">Paste reply</button></div><div class=stack id=onlinePanel><p style="margin:0">Create a personalized plan for 1–24 weeks. Review before adding it to Ascent.</p>'+(session?'<label class=consent><input type=checkbox id=consent> Send my goal, week count and daily minutes to the project server and Cloudflare AI. Leave out private information.</label><label class=consent><input type=checkbox id=fallback> If needed, also allow Groq and OpenRouter’s free model providers to process this request.</label><button class=primary id=runAI onclick="runAI()">Generate roadmap '+icon(12)+'</button><small><span id=quota15>Daily allowance</span></small><button type=button class=plain onclick="refreshQuota()">Refresh usage</button><small>Failed attempts can count. Saved plans remain available offline.</small>':'<button class=primary onclick="rememberInput();cloud()">Connect cloud account</button><small>Direct AI needs an Ascent project with generation enabled. No provider key is entered here. Offline plans and Paste reply work without sign-in.</small>')+'<div id=aiStatus class=amber role=status></div></div><div id=localPanel class=stack hidden><small>Pick a ready-made plan. It uses the start date and minutes you choose, with its own week count. No account or AI credits needed.</small>'+starterPaths.map(([t,d],i)=>'<button class=starter onclick="loadStarter('+i+')"><span>'+t+'<small>'+d+'</small></span>'+icon(12)+'</button>').join('')+'</div></div>'
 }
-function setMode(n){
+function setMode(n){if(n===0)refreshQuota()
  ;['online','local','manual'].forEach((k,i)=>{$(k+'Panel').hidden=i!==n;$(k+'Mode').classList.toggle('selected',n===i)})
  $('spanWeeks').disabled=n===1;$('spanWeeks').max=n===0?24:104
  if(n===1)$('problem').textContent=''
@@ -209,13 +223,13 @@ async function runAI(){
  let data=await r.json()
  if(!r.ok){out.textContent=r.status===404?'The project owner needs to deploy ascent-plan. Try Offline.':r.status===401?'Sign in again to use AI.':data.error||'AI unavailable. Try Offline or Paste reply.';return}
  if(!Array.isArray(data.weeks)||data.weeks.length!==d.weeks)throw Error()
- let plan={goal:d.goal.slice(0,160),minutes:d.minutes,weeks:data.weeks.map(w=>({...w,...resource(w.title+' '+d.goal)}))}
+ let plan={goal:compact15(d.goal),minutes:d.minutes,weeks:data.weeks.map(w=>({...w,...resource(w.title,d.goal)}))}
  let raw=JSON.stringify(plan);parsePlan(raw);aiDraft.raw=raw
  if(!modal.open||!btn.isConnected){toast('Plan ready. Reopen Plan with AI and choose Paste reply.');return}
  $('answer').value=raw;out.textContent='';previewPlan()
- let el=document.createElement('small');el.textContent='Generated by '+data.provider+'. Course references and search links are added by Ascent. Verify suitability before studying.';modal.querySelector('.stack').prepend(el)
+ let el=document.createElement('small');el.textContent='Generated by '+data.provider+'. Ascent adds direct references where available. Verify suitability before studying.';modal.querySelector('.stack').prepend(el)
  }catch{out.textContent='The AI service did not return a usable plan. Check your connection or use Offline.'}
- finally{btn.disabled=false}
+ finally{btn.disabled=false;refreshQuota()}
 }
 
 const samplePlan={goal:"Build my first website",minutes:30,weeks:[
@@ -291,9 +305,9 @@ function previewPlan(){
  let d=rememberInput()
  try{
  if(!d.date||!/^\d{4}-\d\d-\d\d$/.test(d.date)||+d.date.slice(0,4)>9997)throw Error('Choose a valid starting date.')
- let b=parsePlan(d.raw);activePlan=b
+ let b=parsePlan(d.raw);b.goal=compact15(b.goal);for(const w of b.weeks)if(!w.url||searchURL15(w.url))Object.assign(w,resource(w.title,b.goal));activePlan=b
  let p=b.weeks.filter(w=>w.project).length
- popup('Review your roadmap','<div class="tag mint">'+b.weeks.length+' weeks · '+b.minutes+' min/day</div><h2>'+esc(b.goal)+'</h2><div>'+b.weeks.reduce((n,w)=>n+w.tasks.length,0)+' tasks · '+p+' projects · Starts '+d.date+'</div>'+(d.weeks!==b.weeks.length?'<b class=amber>Your AI returned '+b.weeks.length+' weeks. You requested '+esc(d.weeks)+'.</b>':'')+'<small>Review lesson addresses before opening them. AI links can be incorrect or paid. Only the listed tasks will be scheduled.</small>'+b.weeks.map((w,i)=>'<details class=planRow '+(i?'':'open')+'><summary>'+pad(i+1)+' · '+esc(w.title)+'</summary><p>'+esc(w.practice)+'</p>'+(w.url?'<span class=mint>'+esc(w.lesson)+'</span><small>'+esc(w.url)+'</small>':'<small>No lesson link provided.</small>')+w.tasks.map((t,j)=>'<div class=item><small>'+planDate(d.date,7*i+j)+'</small>'+esc(t)+'</div>').join('')+(w.project?'<b class=amber>Project · '+esc(w.project)+'</b>':'')+'</details>').join('')+(s.person?'<small>Your current plan, tasks, projects, notes and progress will stay available under Roadmap → Saved plans. Your profile and finances stay shared.</small>':field('Your name','student','text',d.name||'','id=confirmName maxlength=45'))+'<button class=primary onclick="installPlan()">Use this roadmap</button><button onclick="newPlan()">Back to edit</button>')
+ popup('Review your roadmap','<div class="tag mint">'+b.weeks.length+' weeks · '+b.minutes+' min/day</div><label>Plan title<input id="planTitle15" maxlength="46" value="'+esc(b.goal)+'"></label><div>'+b.weeks.reduce((n,w)=>n+w.tasks.length,0)+' tasks · '+p+' projects · Starts '+d.date+'</div>'+(d.weeks!==b.weeks.length?'<b class=amber>Your AI returned '+b.weeks.length+' weeks. You requested '+esc(d.weeks)+'.</b>':'')+'<small>Review lesson addresses before opening them. AI links can be incorrect or paid. Only the listed tasks will be scheduled.</small>'+b.weeks.map((w,i)=>'<details class=planRow '+(i?'':'open')+'><summary>'+pad(i+1)+' · '+esc(w.title)+'</summary><p>'+esc(w.practice)+'</p>'+(w.url?'<span class=mint>'+esc(w.lesson)+'</span><small>'+esc(w.url)+'</small>':'<small>No lesson link provided.</small>')+w.tasks.map((t,j)=>'<div class=item><small>'+planDate(d.date,7*i+j)+'</small>'+esc(t)+'</div>').join('')+(w.project?'<b class=amber>Project · '+esc(w.project)+'</b>':'')+'</details>').join('')+(s.person?'<small>Your current plan, tasks, projects, notes and progress will stay available under Roadmap → Saved plans. Your profile and finances stay shared.</small>':field('Your name','student','text',d.name||'','id=confirmName maxlength=45'))+'<button class=primary onclick="installPlan()">Use this roadmap</button><button onclick="newPlan()">Back to edit</button>')
  modal.scrollTop=0
  }catch(e){$('problem').textContent=e.message;$('fixReply').hidden=!d.raw.trim();$('problem').scrollIntoView({block:'center'})}
 }
@@ -301,6 +315,7 @@ const planFields=['seeded','path','custom','subject','minutesGoal','w','complete
 function snapshot(){return Object.fromEntries(planFields.map(k=>[k,s[k]??(k==='aiProjects'?[]:false)]))}
 function installPlan(){
  let b=activePlan,d=aiDraft
+ if(b&&$('planTitle15'))b.goal=$('planTitle15').value.trim()||b.goal
  if(!b)return
  if(session&&(conflict||busy||!rev&&status!=='Synced'))return tell('Wait for sync or resolve the conflict first.')
  if(!s.person){let name=$('confirmName').value.trim();if(!name){$('confirmName').focus();return} s.person=name}
@@ -308,14 +323,115 @@ function installPlan(){
  let a={path:'Custom',custom:[],subject:b.goal,minutesGoal:b.minutes,w:0,completed:[],work:[],projectNotes:{},tasks:[],notes:{},aiProjects:[],fromAI:true}
  b.weeks.forEach((w,i)=>{
  a.custom.push([w.title,'My roadmap',w.url?[[w.lesson,w.url]]:[],w.practice,''])
- w.tasks.forEach((name,j)=>a.tasks.push({week:i,name,date:planDate(d.date,i*7+j),done:false,priority:'Normal'}))
+ w.tasks.forEach((name,j)=>a.tasks.push({uid15:Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-'),week:i,name,date:planDate(d.date,i*7+j),done:false,priority:'Normal'}))
  if(w.project)a.aiProjects.push({name:w.project,week:i+1})
  })
  showAllTasks=false;a.seeded=a.custom.map((_,i)=>i);Object.assign(s,a);weeks=s.custom;aiDraft={};activePlan=null;modal.close();save();go(0);toast('Roadmap ready. Open Tasks to see your schedule.')
 }
-function savedPlans(){
- popup('Saved plans','<small>Switching changes the active plan, notes, tasks and project list. Your files, timer history and finances are shared.</small>'+s.plans.map((a,i)=>'<button onclick="switchPlan('+i+')">'+esc(a.subject)+' · '+a.completed.length+'/'+(a.path==='Custom'?a.custom.length:54)+' weeks</button>').join(''))
+let quotaSeq=0
+async function refreshQuota(){
+ const el=$('quota15'),id=++quotaSeq
+ if(!session||!el)return
+ el.textContent='Checking daily allowance…'
+ try{
+ const q=await request('/rest/v1/rpc/ascent_my_usage',{},session.access_token)
+ if(id!==quotaSeq||!el.isConnected)return
+ if(!Number.isInteger(q.remaining)||!Number.isInteger(q.cap))throw Error()
+ el.textContent=q.remaining+' / '+q.cap+' attempts left today · Resets '+new Date(q.reset_at).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})
+ }catch{if(id===quotaSeq)el.textContent='Usage unavailable · Refresh after setup or reconnect.'}
 }
+async function deleteSaved(i){
+ const plan=s.plans[i]
+ if(!plan||conflict)return tell('Resolve sync first.')
+ if(!await ask('Delete “'+plan.subject+'” and its weekly notes, tasks, progress and projects? Shared files and finances stay. Export a backup first if needed.','Delete plan','Delete saved plan?',true))return
+ if(s.plans[i]!==plan||conflict)return
+ s.plans.splice(i,1);modal.close();save();render();if(s.plans.length)savedPlans();toast('Saved plan deleted')
+}
+function savedPlans(){
+ popup('Saved plans','<small>Your active plan is protected. Switch to another plan before deleting it.</small>'+s.plans.map((a,i)=>'<div class="saved15"><button class="spacer plan15" onclick="switchPlan('+i+')">'+esc(compact15(a.subject))+' · '+a.completed.length+'/'+(a.path==='Custom'?a.custom.length:54)+' weeks</button><button class=plain onclick="rename15('+i+')">Rename</button><button class=danger onclick="deleteSaved('+i+')">Delete</button></div>').join(''))
+}
+function noteTools(){
+ return '<div class="tools"><button onclick="findNotes()">Search notes</button><button onclick="addOutline()">Template</button><button onclick="wideNote(this)">Expand</button></div>'
+}
+function wideNote(b){
+ const big=$('pad15').classList.toggle('wide15')
+ b.textContent=big?'Shrink':'Expand';$('studyText').focus()
+}
+function findNotes(){
+ popup('Search this plan','<input id=query15 type=search aria-label="Search weekly notes" placeholder="Topic or phrase" oninput="search15()"><div class=stack id=hits15></div>')
+ search15();$('query15').focus()
+}
+function search15(){
+ const q=$('query15').value.trim().toLowerCase()
+ $('hits15').innerHTML=weeks.map(([title],i)=>{
+ const body=String(s.notes[i]||''),at=body.toLowerCase().indexOf(q)
+ if(!body&&!q||at<0&&!title.toLowerCase().includes(q))return ''
+ return '<button class="plan15" onclick="modal.close();focusWeek('+i+')">'+pad(i+1)+' · '+esc(title)+'<small>'+esc(body.slice(Math.max(0,at-30),at+80))+'</small></button>'
+ }).join('')||'<small>No matching notes yet.</small>'
+}
+function addOutline(){
+ let a=$('studyText')
+ a.value+=(a.value?'\n\n':'')+'# '+weeks[s.w][0]+'\n\n**Key idea**\n\n**What I practiced**\n\n**Questions**\n\n# Next steps\n- [ ] '
+ a.focus();a.setSelectionRange(a.value.length,a.value.length);a.dispatchEvent(new Event('input'))
+}
+function words15(v){return (v.trim().match(/\S+/g)||[]).length+' words'}
+function edit15(a){
+ s.notes[s.w]=a.value
+ $('count15').textContent=words15(a.value)
+ const state=$('save15'),v=a.value
+ state.textContent='Saving…'
+ save().then(()=>{if(a.value===v)state.textContent='Saved on device'}).catch(()=>state.textContent='Save failed · Export now')
+}
+function daily15(){
+ const m=s.minutes[day()]||0,g=s.minutesGoal||30,t=s.tasks.filter(t=>t.week===s.w&&!t.done).sort((a,b)=>a.date.localeCompare(b.date))[0]
+ return '<div class="card full"><div class=row><b>Today · '+m+' / '+g+' min</b><button class=plain onclick="go(2)">Tasks →</button></div><div class=track15><div style="width:'+Math.min(100,Math.max(0,100*m/g))+'%"></div></div><small>'+(t?'Up next · '+esc(t.name):'Week checklist complete')+'</small></div>'
+}
+function compact15(v){
+ const text=String(v||'').replace(/\s+/g,' ').trim()
+ if(text.length<=46)return text
+ const known=[[/davinci resolve/i,'DaVinci Resolve · Video Editing'],[/video edit/i,'Video Editing'],[/graphic design/i,'Graphic Design'],[/python/i,'Python Programming'],[/cyber ?security/i,'Cybersecurity'],[/medical doctor/i,'Medical Career Preparation'],[/networking/i,'Computer Networking'],[/web dev/i,'Web Development']]
+ const hit=known.find(([re])=>re.test(text))
+ if(hit)return hit[1]
+ const a=text.replace(/^.*?\b(?:learn|study|become|master)\s+(?:an? )?/i,'').split(/[.,!?;]| from scratch| including /i)[0].trim()||text
+ const b=a.split(' ').slice(0,6).join(' ')
+ return (b[0].toUpperCase()+b.slice(1)).slice(0,46)
+}
+function searchURL15(u){
+ try{const x=new URL(u);return /(^|\.)(google\.[a-z.]+|bing\.com|duckduckgo\.com|search\.yahoo\.com)$/.test(x.hostname)&&/^\/(search|url|$)/.test(x.pathname)}catch{return false}
+}
+function resource(t,goal=''){
+ const content=t+' '+goal
+ if(/davinci resolve|video edit|color grading|fairlight/i.test(content))return {lesson:'DaVinci Resolve training · Blackmagic Design',url:'https://www.blackmagicdesign.com/products/davinciresolve/training'}
+ if(/networking|TCP\/IP|subnet|routing|network basics/i.test(content))return {lesson:'Networking Basics · Cisco',url:'https://www.netacad.com/courses/networking-basics'}
+ if(/typography/i.test(t))return {lesson:'Typography · LearnFree',url:'https://edu.gcfglobal.org/en/beginning-graphic-design/typography/1/'}
+ if(/python/i.test(content)){
+ const n=[/variables|basics|intro/i,/condition|control flow/i,/loop/i,/exception/i,/libraries|module/i,/unit test/i,/file/i,/regex|regular exp/i,/object.oriented/i].findIndex(re=>re.test(t))
+ if(n>=0)return {lesson:'CS50 Python · Week '+n,url:'https://cs50.harvard.edu/python/2022/weeks/'+n+'/'}
+ }
+ return course15(t)||course15(goal)||{url:'',lesson:'Add your own lesson'}
+}
+function links15(row,goal){
+ const valid=row[2].filter(([,u])=>!searchURL15(u))
+ if(valid.length||!row[2].length)return valid
+ const hit=resource(row[0],goal);return hit.url?[[hit.lesson,hit.url]]:[]
+}
+function rename15(i){
+ const plan=s.plans[i]
+ form('Rename plan',field('Plan title','title','text',compact15(plan.subject),'maxlength=46 required'),d=>{if(s.plans[i]===plan&&d.title.trim())plan.subject=d.title.trim()})
+}
+function compare15(local,cloud){
+ const names={tasks:'Tasks',notes:'Notes',plans:'Saved plans',custom:'Weekly topics',w:'Focus week',subject:'Plan title',sessions:'Focus sessions',money:'Money',files:'Files',cert:'Certificates',completed:'Completed weeks',work:'Projects',projectNotes:'Project logs'}
+ const changes=Object.keys(names).filter(k=>!same15(local[k],cloud[k])).map(k=>names[k])
+ const summary=x=>compact15(x.subject)+' · '+x.tasks.length+' tasks · '+Object.keys(x.notes).length+' notes'
+ const diff=keys15({},local.notes,cloud.notes).filter(k=>!same15(local.notes[k],cloud.notes[k])).slice(0,3)
+ return 'Device • '+summary(local)+'\nCloud • '+summary(cloud)+'\n\nDifferences • '+(changes.join(', ')||'Profile details')+diff.map(k=>'\n\nWeek '+(+k+1)+' note excerpts\nDevice • '+String(local.notes[k]||'—').slice(0,85)+'\nCloud • '+String(cloud.notes[k]||'—').slice(0,85)).join('')
+}
+function mark15(i){
+ const lines=s.notes[s.w].split('\n')
+ lines[i]=lines[i].replace(/^- \[([ xX])\] /,(_,v)=>v===' '?'- [x] ':'- [ ] ')
+ const a=$('studyText');a.value=lines.join('\n');edit15(a)
+}
+
 function switchPlan(i){showAllTasks=false;let old=snapshot(),next=s.plans[i];s.plans[i]=old;for(let k of planFields)s[k]=next[k];weeks=s.path==='Custom'?s.custom:built;save();modal.close();go(0)}
 function aiProjects(){
  return '<div class=card><h2>'+s.work.length+' / '+s.aiProjects.length+' projects finished</h2>'+(s.aiProjects.map((a,i)=>'<div class="item line"><input type=checkbox '+(s.work.includes(i)?'checked':'')+' onchange="toggle(\'work\','+i+',this.checked)"><span>'+esc(a.name)+'<small>Week '+a.week+'</small></span><button class=plain onclick="project('+i+')">Details</button></div>').join('')||'<p>This plan contains no projects.</p>')+'</div>'
@@ -358,7 +474,7 @@ async function portrait(input){
  try{let bitmap=await createImageBitmap(input.files[0]);let size=Math.min(bitmap.width,bitmap.height),c=document.createElement('canvas');c.width=c.height=320;c.getContext('2d').drawImage(bitmap,(bitmap.width-size)/2,(bitmap.height-size)/2,size,size,0,0,320,320);bitmap.close();if(original!==s)return;s.avatar=c.toDataURL('image/jpeg',.88);photoRefresh()}catch{tell('Pick a JPG or PNG image.')}
 }
 function editWeek(i=-1){
- let a=s.custom[i]||['','My roadmap',[],'','']
+ let a=s.custom[i]?[...s.custom[i]]:null;if(a)a[2]=links15(a,s.subject);a=a||['','My roadmap',[],'','']
  form('Custom week',field('Topic','topic','text',a[0])+field('Practice task','practice','text',a[3])+'<label>Lesson URL (optional)<input name=url type=url pattern="https://.+" value="'+esc(a[2][0]?.[1]||'')+'"></label>',d=>{
  let row=[d.topic,'My roadmap',d.url?[['Lesson',d.url]]:[],d.practice,''];s.custom[i<0?s.custom.length:i]=row
  })
@@ -375,9 +491,10 @@ function insights(){
  return '<div class=stack><div class=shelf>'+[['Level '+(Math.floor(xp/250)+1),xp+' XP earned'],[streak+' days','Study streak'],[mins+' min','Last 7 days']].map(([n,t])=>'<div class=card><div class="big mint">'+n+'</div>'+t+'</div>').join('')+'</div><div class=card><h2>Focus this week</h2><p>Daily target · '+s.minutesGoal+' minutes</p>'+list.map(([d,n])=>'<div class=line><b style="width:40px">'+d+'</b><div class="bar spacer"><div style="width:'+Math.min(100,100*n/s.minutesGoal)+'%"></div></div>'+n+' min</div>').join('')+'</div><div class=card><h2>Achievements</h2>'+[[s.completed.length,'First week complete'],[streak>=3,'Three days in a row'],[s.work.length,'First project'],[s.cert.length,'First credential'],[s.completed.length===weeks.length,'Roadmap complete']].map(([a,b])=>'<div class="item row">'+b+'<b class="'+(a?'mint':'muted')+'">'+(a?'Earned':'Locked')+'</b></div>').join('')+'<p>Complete tasks, weeks, projects or focus sessions to build a streak. Each level takes 250 XP.</p></div></div>'
 }
 function preferences(){
- return '<div class=stack><div class="card stack"><h2>'+esc(s.person)+'</h2><small>'+esc(s.subject)+'</small><button onclick="setup(true)">Edit profile & appearance</button><button onclick="cloud()">Cloud & sign-in</button><small>'+esc(status)+'</small><button onclick="go(9)">Backup & restore</button></div><div class="card stack"><h2>Ascent 1.0 · Build 14 · Community</h2><p>Ascent checks GitHub for updates on launch and every six hours. You choose when to install.</p><button onclick="checkBuild(true)">Check for updates</button><div id=releases></div></div></div>'
+ return '<div class=stack><div class="card stack"><h2>'+esc(s.person)+'</h2><small>'+esc(s.subject)+'</small><button onclick="setup(true)">Edit profile & appearance</button><button onclick="cloud()">Cloud & sign-in</button><small>'+esc(status)+'</small><button onclick="go(9)">Backup & restore</button></div><div class="card stack"><h2>Ascent 1.0 · Build 15 · Community</h2><p>Ascent checks GitHub for updates on launch and every six hours. You choose when to install.</p><button onclick="checkBuild(true)">Check for updates</button><div id=releases></div></div></div>'
 }
 async function checkBuild(manual=false){
+ if(/Android/i.test(navigator.userAgent)){if(manual)tell('This test APK uses a separate signing key. Get compatible test updates directly from the developer.');return}
  const out=manual&&$('releases'), repo='Nevdev-jpg/-Ascent'
  if(out)out.textContent='Checking…'
  try{
@@ -386,7 +503,7 @@ async function checkBuild(manual=false){
  let r=await res.json(),m=/^v(\d+)\.(\d+)\.(\d+)$/.exec(r.tag_name)
  if(!m||r.draft||r.prerelease)throw Error()
  const [a,b,c]=m.slice(1).map(Number)
- if(a<1||a===1&&b===0&&c<=14){if(out)out.textContent='You are up to date.';return}
+ if(a<1||a===1&&b===0&&c<=15){if(out)out.textContent='You are up to date.';return}
  const name=/Android/i.test(navigator.userAgent)?'Ascent.apk':'Ascent-Setup.exe'
  const url='https://github.com/'+repo+'/releases/download/'+m[0]+'/'+name
  if(!r.assets.some(x=>x.name===name&&x.browser_download_url===url))throw Error()
@@ -456,6 +573,62 @@ async function restore(input){try{
  }catch{tell('Choose a valid Ascent backup.')}input.value=''}
 const config={host:'https://tfzprpflbaipsqesdkor.supabase.co',pk:'sb_publishable_BGO6GsdvoWwWa7yOnZL8Bw_dqW18P6a'}
 let sessionStore=sessionStorage.getItem('asc-session8')?sessionStorage:localStorage
+let baseline15=null
+const clean15=x=>JSON.parse(JSON.stringify({...x,timer:0,duration:undefined}))
+const same15=(a,b)=>JSON.stringify(a)===JSON.stringify(b)
+function pick15(base,a,b){
+ if(same15(a,b)||same15(b,base))return a
+ if(same15(a,base))return b
+ throw Error('overlap')
+}
+function keys15(a,b,c){return [...new Set([...Object.keys(a),...Object.keys(b),...Object.keys(c)])]}
+function merge15(base,a,b){
+ if(!base||!a.person||!b.person)throw Error('missing')
+ if(same15(base,a)||same15(a,b))return b
+ if(same15(base,b))return a
+ for(const key of ['path','subject','custom','fromAI','aiProjects','plans']){
+ if(!same15(base[key],a[key])||!same15(base[key],b[key]))throw Error('plan changed')
+ }
+ const out=Object.create(null)
+ for(const k of keys15(base,a,b)){
+ const x=base[k],l=a[k],r=b[k]
+ if(k==='tasks'&&l.length>=x.length&&r.length>=x.length){
+ const rows=x.map((v,i)=>{
+ if(!v.uid15 && (!same15(v,l[i])||!same15(v,r[i]))){
+ for(const row of [l[i],r[i]])if(row.name!==v.name||row.week!==v.week||row.date!==v.date)throw Error('legacy task changed')
+ }
+ if(v.uid15&&(v.uid15!==l[i].uid15||v.uid15!==r[i].uid15))throw Error('order')
+ return pick15(v,l[i],r[i])
+ })
+ for(const t of [...r.slice(x.length),...l.slice(x.length)]){
+ if(!t.uid15){if(rows.some(v=>same15(v,t)))continue}
+ else{const prior=rows.find(v=>v.uid15===t.uid15);if(prior){pick15(null,prior,t);continue}}
+ rows.push(t)
+ }
+ out[k]=rows
+ }else if(['notes','projectNotes'].includes(k)&&x&&l&&r){
+ out[k]=Object.fromEntries(keys15(x,l,r).map(i=>[i,pick15(x[i],l[i],r[i])]).filter(([,v])=>v!==undefined))
+ }else if(['activeDays','completed','work','seeded'].includes(k)&&[x,l,r].every(Array.isArray)){
+ out[k]=[...new Set([...l,...r])].filter(i=>!x.includes(i)||l.includes(i)&&r.includes(i))
+ }else if(k==='w')out[k]=l===x?r:l
+ else out[k]=pick15(x,l,r)
+ }
+ return clean15(out)
+}
+function wait15(){
+ return modal.open||document.querySelector('.ascentQuestion[open]')||document.activeElement.matches('input,textarea,select')||!$('reader').hidden
+}
+async function reconcile15(token){
+ const [r]=await request('/rest/v1/ascent_profiles?select=revision,payload',null,token)
+ if(!r||!session||session.access_token!==token)return
+ let merged
+ try{merged=validate(merge15(baseline15,clean15(s),clean15(r.payload)))}
+ catch{conflict=true;setStatus('Conflict • choose a copy');return}
+ if(wait15()){setStatus('Finish editing to sync');clearTimeout(waiting);waiting=setTimeout(sync,3500);return}
+ baseline15=clean15(r.payload);rev=r.revision;acceptCloudProfile(merged);dirty=true
+ await persist();render();setStatus('Merging changes…');clearTimeout(waiting);waiting=setTimeout(sync,200)
+}
+
 let db,profileKey='local',session=JSON.parse(sessionStore.getItem('asc-session8')||'null'),rev=0,dirty=false,changing=0,waiting,conflict=false,busy=false,started=false
 let status='Offline profile',fresh=()=>({v:1,w:0,completed:[],tasks:[],notes:{},cert:[],money:[],goal:100000,work:[],sessions:[],vault:'Ascent',timer:0})
 function hydrate(data){
@@ -466,7 +639,7 @@ async function init(){
  if(!db)db=await new Promise((ok,fail)=>{let q=indexedDB.open('AscentData',1);q.onupgradeneeded=()=>q.result.createObjectStore('profiles');q.onsuccess=()=>ok(q.result);q.onerror=()=>fail(q.error)})
  profileKey=session?config.host+'/'+session.user.id:'local'
  let entry=await new Promise((ok,fail)=>{let q=db.transaction('profiles').objectStore('profiles').get(profileKey);q.onsuccess=()=>ok(q.result);q.onerror=fail})
- rev=entry?.rev||0;dirty=!!entry?.dirty
+ rev=entry?.rev||0;dirty=!!entry?.dirty;baseline15=entry?.baseline15||(!dirty&&entry?.rev?clean15(entry.s):null)
  let prior=!session&&!entry&&localStorage.getItem(key)
  hydrate(entry?.s||prior&&JSON.parse(prior)||fresh())
  if(prior){s.person=s.person||'Learner';save()}
@@ -476,10 +649,10 @@ async function init(){
  if(session)await sync()
 }
 function persist(){
- let t=db.transaction('profiles','readwrite');t.objectStore('profiles').put({s,rev,dirty},profileKey)
+ let t=db.transaction('profiles','readwrite');t.objectStore('profiles').put({s,rev,dirty,baseline15},profileKey)
  return new Promise((ok,fail)=>{t.oncomplete=ok;t.onabort=t.onerror=()=>{tell('Storage unavailable. Export a backup before closing.');fail(t.error)}})
 }
-function save(){changing++;dirty=true;persist();if(session){setStatus('Changes pending');clearTimeout(waiting);waiting=setTimeout(sync,1400)}}
+function save(){changing++;dirty=true;const stored=persist();if(session){setStatus(conflict?'Conflict • choose a copy':'Changes pending');clearTimeout(waiting);waiting=setTimeout(sync,1400)}return stored}
 function setStatus(a){status=a;if($('syncState'))$('syncState').textContent=a;if($('live'))$('live').textContent=a}
 async function request(path,data,token,method){
  if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.host))throw Error('Check the Supabase URL.')
@@ -509,16 +682,19 @@ async function sync(){
  }
  let token=session.access_token
  if(dirty&&s.person){
- let result=await request('/rest/v1/rpc/ascent_save',{expected:rev,content:{...s,timer:0,duration:undefined}},token)
- if(!result){conflict=true;setStatus('Conflict • choose a copy');return}
+ const sent=clean15(s)
+ if(baseline15&&same15(sent,baseline15)){dirty=false;await persist();setStatus(dirty?'Changes pending':'Synced');return}
+ let result=await request('/rest/v1/rpc/ascent_save',{expected:rev,content:sent},token)
+ if(!result){await reconcile15(token);return}
+ baseline15=sent
  rev=result;dirty=changing!==edit;await persist()
  }else{
  let [m]=await request('/rest/v1/ascent_profiles?select=revision',null,token)
  if(m&&m.revision>rev&&changing===edit){
  if(modal.open||$('reader')&&!$('reader').hidden||document.activeElement.matches('input,textarea,select')){setStatus('Update waiting');return}
  let [r]=await request('/rest/v1/ascent_profiles?select=revision,payload',null,token)
- if(changing!==edit||modal.open||document.activeElement.matches('input,textarea,select'))return
- acceptCloudProfile(r.payload);rev=r.revision;dirty=false;await persist();render()
+ if(changing!==edit||wait15())return
+ baseline15=clean15(r.payload);acceptCloudProfile(r.payload);rev=r.revision;dirty=false;await persist();render()
  }
  if(!m&&!s.person&&status==='Checking account…'&&!modal.open)setStatus('Synced')
  }
@@ -527,15 +703,15 @@ async function sync(){
  finally{busy=false;if(changing!==edit&&dirty)setTimeout(sync,1800)}
 }
 async function resolveCopy(){
- if(busy||!conflict)return
+ if(busy)return;if(!conflict)return tell('No sync conflict to resolve.')
  try{
  let [r]=await request('/rest/v1/ascent_profiles?select=revision,payload',null,session.access_token)
  if(!r)return
- if(!await ask('Keep this device’s copy and replace the cloud version? Cancel to see the other option.')){
- if(!await ask('Replace this device’s changes with the cloud version? Cancel to leave both untouched.'))return
+ if(!await ask(compare15(s,r.payload)+'\n\nKeep this device and overwrite the cloud? Cancel to see the other option.','Keep device','Compare changes',true)){
+ if(!await ask('Overwrite local changes with the cloud copy? Cancel keeps both unchanged.','Use cloud','Replace local data?',true))return
  acceptCloudProfile(r.payload);dirty=false
  }
- rev=r.revision;conflict=false;await persist();modal.close();render();sync()
+ baseline15=clean15(r.payload);rev=r.revision;conflict=false;await persist();modal.close();render();sync()
  }catch(e){tell(e.message)}
 }
 const authCall=(url,data,token,method)=>request('/auth/v1/'+url,data,token,method)
@@ -672,7 +848,9 @@ async function logout(){
  try{await request('/auth/v1/logout?scope=local',{},token)}catch{}
  clearAccount()
 }
-window.addEventListener('online',sync);setInterval(sync,45000)
+window.addEventListener('online',sync);setInterval(()=>{if(!document.hidden)sync()},30000)
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()})
+ window.addEventListener('focus',()=>{if(!busy&&session&&!dirty)sync()})
 let documentOpen=false,bookdata,volume,pg=1,magnify=false,serial=0,lib
 function closeDoc(){serial++;documentOpen=false;$('reader').hidden=true;$('reader').innerHTML='';document.body.style.overflow='';if(volume)volume.destroy();volume=null}
 function androidBack(){const box=[...document.querySelectorAll(".ascentQuestion[open]")].pop();if(box){box.close();return true}if(modal.open)modal.close();else if(documentOpen)closeDoc();else if(side.classList.contains('open'))side.classList.remove('open');else if(page!==0)go(0);else return false;return true}
@@ -731,7 +909,7 @@ function prepareWeek(){
   s.seeded.push(s.w)
   let w=weeks[s.w]
   for(const name of ['Study '+w[0],w[3]||'Practice '+w[0],'Write a short summary']){
-   s.tasks.push({name,date:day(),week:s.w,priority:'Normal',done:false})
+   s.tasks.push({uid15:'seed-'+s.w+'-'+s.tasks.length,name,date:day(),week:s.w,priority:'Normal',done:false})
   }
  }
 }
@@ -749,12 +927,12 @@ function taskTabs(){
 function styleNote(mark){
  const a=$('studyText'),v=a.value
  let l=a.selectionStart,r=a.selectionEnd
- if(mark==='# '||mark==='- '){
+ if(mark==='# '||mark==='- '||mark==='- [ ] '){
   l=v.lastIndexOf('\n',l-1)+1
   let part=v.slice(l,r),lines=part.split('\n'),undo=lines.every(x=>x.startsWith(mark))
-  let out=lines.map(x=>undo?x.slice(2):mark+x).join('\n')
+  let out=lines.map(x=>undo?x.slice(mark.length):mark+x).join('\n')
   a.setRangeText(out,l,r,'end')
-  a.setSelectionRange(l+Math.min(out.length,undo?0:2),l+out.length)
+  a.setSelectionRange(l+Math.min(out.length,undo?0:mark.length),l+out.length)
  }else{
   const part=v.slice(l,r),left=v.slice(0,l),right=v.slice(r)
   const wrapped=left.endsWith(mark)&&right.startsWith(mark)&&(mark!=='*'||!left.endsWith('**')||left.endsWith('***'))
@@ -767,11 +945,12 @@ function styleNote(mark){
  a.focus();a.dispatchEvent(new Event('input',{bubbles:true}))
 }
 function noteBar(){
- return '<div class="tools formatting" role=toolbar aria-label="Text formatting">'+[['**','<b>B</b>','Bold'],['*','<i>I</i>','Italic'],['# ','H1','Heading'],['- ','• List','List'],['`','&lt;/&gt;','Code']].map(([m,x,n])=>'<button type=button title="'+n+'" aria-label="'+n+'" onmousedown="event.preventDefault()" onclick="styleNote(\''+m+'\')">'+x+'</button>').join('')+'</div>'
+ return '<div class="tools formatting" role=toolbar aria-label="Text formatting">'+[['**','<b>B</b>','Bold'],['*','<i>I</i>','Italic'],['# ','H1','Heading'],['- ','• List','List'],['- [ ] ','☐ Task','Checklist'],['`','&lt;/&gt;','Code']].map(([m,x,n])=>'<button type=button title="'+n+'" aria-label="'+n+'" onmousedown="event.preventDefault()" onclick="styleNote(\''+m+'\')">'+x+'</button>').join('')+'</div>'
 }
 function previewNote(){
- const body=esc(s.notes[s.w]||'No notes yet.').split('\n').map(line=>{
- let html=line.replace(/`([^`]+)`|\*\*\*(.+?)\*\*\*|\*\*(.+?)\*\*|\*([^*]+)\*/g,(_,code,both,b,i)=>code?'<code>'+code+'</code>':both?'<b><em>'+both+'</em></b>':b?'<b>'+b+'</b>':'<em>'+i+'</em>')
+ const body=esc(s.notes[s.w]||'No notes yet.').split('\n').map((line,i)=>{
+ let html=line.replace(/^- \[ \] /,'☐ ').replace(/^- \[[xX]\] /,'☑ ').replace(/`([^`]+)`|\*\*\*(.+?)\*\*\*|\*\*(.+?)\*\*|\*([^*]+)\*/g,(_,code,both,b,i)=>code?'<code>'+code+'</code>':both?'<b><em>'+both+'</em></b>':b?'<b>'+b+'</b>':'<em>'+i+'</em>')
+ if(/^[☐☑] /.test(html))return '<label style="display:inline-flex;align-items:center;gap:8px"><input type=checkbox '+(html.startsWith('☑')?'checked':'')+' onchange="mark15('+i+')">'+html.slice(2)+'</label>'
  return html.startsWith('# ')?'<h2>'+html.slice(2)+'</h2>':html.replace(/^- /,'• ')
  }).join('\n')
  popup('Note preview','<div style="white-space:pre-wrap;overflow-wrap:anywhere">'+body+'</div>')

@@ -1,5 +1,5 @@
 Unicode True
-Name "Ascent Community 1.0 Build 14"
+Name "Ascent Community 1.0 Build 15"
 OutFile "Ascent-Setup.exe"
 InstallDir "$LOCALAPPDATA\Programs\Ascent Community"
 RequestExecutionLevel user
@@ -14,7 +14,7 @@ CreateShortcut "$SMPROGRAMS\Ascent Community.lnk" "$INSTDIR\Ascent.exe" "" "$INS
 WriteUninstaller "$INSTDIR\Uninstall.exe"
 !define K "Software\Microsoft\Windows\CurrentVersion\Uninstall\Ascent Community"
 WriteRegStr HKCU "${K}" "DisplayName" "Ascent Community"
-WriteRegStr HKCU "${K}" "DisplayVersion" "1.0.14"
+WriteRegStr HKCU "${K}" "DisplayVersion" "1.0.15"
 WriteRegStr HKCU "${K}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
 SectionEnd
 Section "Uninstall"
