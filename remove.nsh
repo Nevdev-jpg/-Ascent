@@ -1,3 +1,4 @@
+Delete "$INSTDIR\resources\app\EDITOR-LICENSES.txt"
 Delete "$INSTDIR\Ascent.exe"
 Delete "$INSTDIR\LICENSE"
 Delete "$INSTDIR\LICENSES.chromium.html"

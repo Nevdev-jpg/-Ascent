@@ -1,6 +1,6 @@
 set -e
 mkdir -p assets classes dex
-cp ../desktop/index.html ../desktop/PDFJS-LICENSE.txt assets/
+cp ../desktop/index.html ../desktop/PDFJS-LICENSE.txt ../desktop/EDITOR-LICENSES.txt assets/
 T=${SDK_ROOT:-.}/android-15
 J=${SDK_ROOT:-.}/android-35/android.jar
 $T/aapt2 compile --dir res -o compiled.zip

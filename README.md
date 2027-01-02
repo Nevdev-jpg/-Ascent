@@ -1,14 +1,14 @@
-# Ascent Community 1.0.16
+# Ascent Community 1.0.17
 
 Plan a course of study, track weekly tasks and take notes on Android and Windows. Start offline with your own topics, import a plan or sign in to sync across devices and use the AI planner.
 
-## Install Build 16
+## Install Build 17
 
 [Download the latest Community release](https://github.com/Nevdev-jpg/-Ascent/releases/latest)
 
 Export a backup first and wait for **Synced** if you use a cloud account.
 
-- **Android 8+** — Open Ascent.apk and tap Update over Build 15 Team. Build 15 requires this one manual download. Build 14 uses a different package. Keep that copy until you have verified your account or restored your offline backup.
+- **Android 8+** — Open Ascent.apk and tap Update over Build 16 Team. Build 14 uses a different package. Keep that copy until you have verified your account or restored your offline backup.
 - **Windows x64** — Close Ascent Community and run Ascent-Setup.exe.
 
 ## Updates
